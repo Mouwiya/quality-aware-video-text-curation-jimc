@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the associated JIMC article when final bibliographic metadata become available."
+authors:
+  - family-names: "Al-Qaisieh"
+    given-names: "Mouwiya S. A."
+title: "Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget — reproducibility companion"
+type: software
+repository-code: "https://github.com/Mouwiya/quality-aware-video-text-curation-jimc"

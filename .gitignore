@@ -1,0 +1,27 @@
+# Third-party media, large models and local-only inputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.parquet
+*.duckdb
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/metadata/
+data/frame_cache*/
+data/videos/
+data/splits/*.csv
+results/checkpoints/
+results/evaluation/raw/
