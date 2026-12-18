@@ -1,0 +1,7 @@
+duckdb>=1.1.0,<2.0
+requests>=2.32,<3.0
+opencv-python-headless>=4.10,<5.0
+transformers>=4.49,<5.0
+huggingface_hub>=0.27,<1.0
+pillow>=10,<13
+safetensors>=0.4,<1.0
