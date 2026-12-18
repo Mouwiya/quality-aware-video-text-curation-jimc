@@ -46,6 +46,10 @@ Exact replication requires the **frozen split manifests and accessible third-par
 
 The **original development repository is retained for reference and is not modified by this release**: https://github.com/Mouwiya/quality-aware-video-text-curation
 
+## Licence and third-party resources
+
+The original software code in this repository is released under the [MIT licence](LICENSE), subject to the rights of the respective contributors. This code licence does **not** grant rights to WebVid, MSR-VTT, source videos, video captions, pretrained models, or other third-party materials; their terms apply independently.
+
 ## Citation
 
 Please cite the associated JIMC article once its final publication metadata and DOI are available. Do not cite this repository as the creator of the underlying datasets.
