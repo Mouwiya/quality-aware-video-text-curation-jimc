@@ -1,0 +1,226 @@
+{
+  "status": "EVIDENCE_COMPLETE_WITH_OPEN_ISSUES",
+  "validation_issues": [],
+  "source_git_head": "c50b96fc7d638df48ce145ab333ff2c58d84868c",
+  "git_worktree_clean": false,
+  "source_artifacts": {
+    "wp1_readiness": {
+      "relative_path": "results\\revision_2026\\freeze_audit\\readiness_audit.json",
+      "sha256": "3dd3e01767d0211515412fd72ba7b03ea9dc3b7ca070d99e62aa73c52fe6a85d"
+    },
+    "wp2_manuscript_scan": {
+      "relative_path": "results\\revision_2026\\freeze_audit\\manuscript_reconciliation.json",
+      "sha256": "633ac9ebf9362245a347fdfe491ee27a249e98189c960e2a3885e6b3daedf82a"
+    },
+    "wp3_caption_diversity": {
+      "relative_path": "results\\revision_2026\\freeze_audit\\caption_diversity_verified.json",
+      "sha256": "ac982668566921d5b4fc579862f1ee7d1fcd65fe63c5a30a0e96102caf90ac33"
+    },
+    "wp3_short_caption": {
+      "relative_path": "results\\revision_2026\\freeze_audit\\short_caption_cases.json",
+      "sha256": "8275891cde5db0f49b43a75e6055ea54675886b706067aba32cd6a2a43d370d8"
+    },
+    "paired_statistics": {
+      "relative_path": "results\\revision_2026\\statistics\\paired_comparisons.csv",
+      "sha256": "ea21013506441186ec968510f319d8683d5636f0504952fe5d76fc2a5f7045c5"
+    },
+    "paired_aggregate": {
+      "relative_path": "results\\revision_2026\\statistics\\aggregate_metrics.csv",
+      "sha256": "b7b36ddedd395caf502a6931384c3a269cdbdaf0c4ff6824132a68dfe8f81e68"
+    },
+    "epoch_mean_sd": {
+      "relative_path": "results\\revision_2026\\epoch_diagnostics\\epoch_mean_sd.csv",
+      "sha256": "b2da6d3e5333d15575a3c41f4a851ef45048ae346229295a17e47fdc677881c2"
+    },
+    "epoch_change": {
+      "relative_path": "results\\revision_2026\\epoch_diagnostics\\epoch5_minus_epoch1.csv",
+      "sha256": "aa5556105be42fab76e87d6e32790a42a7f2f896607ebcefd678611fbfd29e04"
+    },
+    "duplicate_aggregate": {
+      "relative_path": "results\\revision_2026\\duplicate_sensitivity\\aggregate_summary.csv",
+      "sha256": "7d852b3e5ffa36de3c347ea50ac988b415821be742377283bd17da0b21ad9a02"
+    },
+    "duplicate_individual": {
+      "relative_path": "results\\revision_2026\\duplicate_sensitivity\\individual_summary.csv",
+      "sha256": "1b15e1eaa6c6fe5870a205bb19d538d6154936ccef6e3c1b86fdcf525da0bb56"
+    },
+    "duplicate_screening": {
+      "relative_path": "results\\reproducibility\\reviewer_audits\\audit_evidence.json",
+      "sha256": "f14508615366b772e54299b3ad5b282c98b70666e4f7aa56c59fa3cd19a55228"
+    },
+    "visual_review_notes": {
+      "relative_path": "results\\reproducibility\\reviewer_audits\\provisional_visual_review.md",
+      "sha256": "370069f3edf80334f635dd284d7dbe9e90267da769fd46ca18eb940dc795d7ec"
+    },
+    "msrvtt_split": {
+      "relative_path": "data\\splits\\msrvtt_test_1k.csv",
+      "sha256": "52ad21e70856c6aa896ac3ad0d728966f466b15fee1b3404a697b2c668bfea59"
+    },
+    "internal_split": {
+      "relative_path": "data\\splits\\internal_eval_1k.csv",
+      "sha256": "c59907221dee4e47bdad876bb8b95882dbee182a312e6e4c311fa3ddd666e1bb"
+    },
+    "random_split": {
+      "relative_path": "data\\splits\\random_10k.csv",
+      "sha256": "3b5a15849cfd56a7597abe3b943d63adbb7f89fc6f9285bebb2f20b6063d5821"
+    },
+    "alignment_split": {
+      "relative_path": "data\\splits\\alignment_10k.csv",
+      "sha256": "6eb59eccf56e8f74cd13530b4e239172076fb0f3f4bcaa20f6e23ec3d91521fc"
+    },
+    "quality_split": {
+      "relative_path": "data\\splits\\quality_10k.csv",
+      "sha256": "b2e9d56b32920bdcbad6417e4bb5f7f01a3d6a8eaa554b158641c5554c167c37"
+    }
+  },
+  "statistical_primary_comparison": [
+    {
+      "benchmark": "internal",
+      "direction": "text_to_video",
+      "metric": "R@1",
+      "comparison": "quality_minus_random",
+      "seed7": "-1.2",
+      "seed123": "5.0",
+      "seed2025": "1.7",
+      "n": "3",
+      "paired_mean": "1.83333",
+      "paired_sample_sd": "3.10215",
+      "paired_t_ci95_low": "-5.87284",
+      "paired_t_ci95_high": "9.5395",
+      "exact_two_sided_signflip_p": "0.5",
+      "units": "percentage_points"
+    },
+    {
+      "benchmark": "internal",
+      "direction": "text_to_video",
+      "metric": "R@5",
+      "comparison": "quality_minus_random",
+      "seed7": "-4.4",
+      "seed123": "5.2",
+      "seed2025": "-2.0",
+      "n": "3",
+      "paired_mean": "-0.4",
+      "paired_sample_sd": "4.996",
+      "paired_t_ci95_low": "-12.81074",
+      "paired_t_ci95_high": "12.01074",
+      "exact_two_sided_signflip_p": "1.0",
+      "units": "percentage_points"
+    },
+    {
+      "benchmark": "internal",
+      "direction": "text_to_video",
+      "metric": "R@10",
+      "comparison": "quality_minus_random",
+      "seed7": "-4.7",
+      "seed123": "3.9",
+      "seed2025": "-4.6",
+      "n": "3",
+      "paired_mean": "-1.8",
+      "paired_sample_sd": "4.9366",
+      "paired_t_ci95_low": "-14.06319",
+      "paired_t_ci95_high": "10.46319",
+      "exact_two_sided_signflip_p": "0.5",
+      "units": "percentage_points"
+    }
+  ],
+  "duplicate_sensitivity_r1": [
+    {
+      "direction": "text_to_video",
+      "metric": "R@1",
+      "method": "random",
+      "mean_full": "22.8",
+      "mean_reduced": "22.71209",
+      "mean_change": "-0.08791",
+      "maximum_abs_change": "0.150702"
+    },
+    {
+      "direction": "text_to_video",
+      "metric": "R@1",
+      "method": "alignment",
+      "mean_full": "21.333333",
+      "mean_reduced": "21.275885",
+      "mean_change": "-0.057448",
+      "maximum_abs_change": "0.06072"
+    },
+    {
+      "direction": "text_to_video",
+      "metric": "R@1",
+      "method": "quality",
+      "mean_full": "24.633332",
+      "mean_reduced": "24.582499",
+      "mean_change": "-0.050833",
+      "maximum_abs_change": "0.147894"
+    }
+  ],
+  "diversity_results": {
+    "random": {
+      "rows": 10000,
+      "mean_word_count": 14.5851,
+      "min_word_count": 0,
+      "unique_unigrams": 14334,
+      "unique_adjacent_bigrams": 78377,
+      "type_token_ratio": 0.098278,
+      "exact_normalized_caption_count": 10000,
+      "token_count_below_3_count": 4,
+      "token_count_below_3_examples": [
+        {
+          "videoid": "1036578935",
+          "token_count": 0
+        },
+        {
+          "videoid": "26220290",
+          "token_count": 2
+        },
+        {
+          "videoid": "11044442",
+          "token_count": 2
+        },
+        {
+          "videoid": "6301838",
+          "token_count": 2
+        }
+      ]
+    },
+    "alignment": {
+      "rows": 10000,
+      "mean_word_count": 14.2126,
+      "min_word_count": 2,
+      "unique_unigrams": 13400,
+      "unique_adjacent_bigrams": 73744,
+      "type_token_ratio": 0.094283,
+      "exact_normalized_caption_count": 10000,
+      "token_count_below_3_count": 1,
+      "token_count_below_3_examples": [
+        {
+          "videoid": "2738411",
+          "token_count": 2
+        }
+      ]
+    },
+    "quality": {
+      "rows": 10000,
+      "mean_word_count": 13.6236,
+      "min_word_count": 4,
+      "unique_unigrams": 13286,
+      "unique_adjacent_bigrams": 71445,
+      "type_token_ratio": 0.097522,
+      "exact_normalized_caption_count": 10000,
+      "token_count_below_3_count": 0,
+      "token_count_below_3_examples": []
+    }
+  },
+  "short_caption_whitespace_below_three": 3,
+  "manuscript_claim_flags": 26,
+  "open_scientific_issues": [
+    "Original full-manuscript reviewer comments must be checked item-by-item before final response.",
+    "Three training records in Random-10K have fewer than three whitespace tokens; verify original filtering implementation, preserve frozen splits.",
+    "Static trainer parity is not frame-level numerical equivalence; original seed42 and fixed-manifest cached three-seed panel must be described separately.",
+    "Matched three training seeds provide low statistical power; no conventional significance established.",
+    "Quality/Alignment pair-quality score is not human-validated.",
+    "Near-duplicate candidate labels provisional; 998-pair post-hoc sensitivity is not an independent benchmark.",
+    "MSR-VTT used a one-caption-per-video internal protocol, not standard multi-caption retrieval.",
+    "Only one model and 10K budget; batch size 4 and absolute pretrained degradation are limitations.",
+    "Manuscript numerical claims, tables and figures require revision and manual sign-off."
+  ],
+  "freeze_policy": "Preserve original eval and split files. No new model tuning on held-out test set. Check all new text against source artifacts."
+}
