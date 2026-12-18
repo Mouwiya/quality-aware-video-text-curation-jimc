@@ -1,0 +1,6 @@
+Stage,Records_pairs
+WebVid-style metadata records audited,10727607
+Eligible after basic metadata filtering,10494839
+Frozen technically valid candidate pool,25000
+Internal evaluation pairs reserved,1000
+Candidate pairs available for scoring and training selection,24000

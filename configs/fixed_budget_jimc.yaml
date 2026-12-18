@@ -1,0 +1,40 @@
+# JIMC-0029-2026: reported experimental conditions (not a full executable Hydra config)
+selection:
+  candidate_pool_size: 25000
+  internal_evaluation_size: 1000
+  scoring_pool_size: 24000
+  training_size_each: 10000
+  candidate_seed: 42
+  conditions: [Random-10K, Alignment-10K, Quality-10K]
+  scoring_model: google/siglip-base-patch16-224
+  scoring_frames: 4
+  quality_alignment_weight: 0.8
+  quality_text_weight: 0.2
+  standardise_quality_components: false
+  ranking_tie_break: ascending_video_identifier
+adaptation:
+  model: microsoft/xclip-base-patch32
+  frames: 8
+  resolution: [224, 224]
+  optimiser: AdamW
+  learning_rate: 0.00001
+  weight_decay: 0.01
+  batch_size: 4
+  epochs: 5
+  seeds: [7, 123, 2025]
+  fp16_amp: true
+  gradient_scaling: true
+  learning_rate_scheduler: null
+  gradient_accumulation: false
+  checkpoint: epoch_5
+retrieval:
+  primary_protocol: independent_features_cosine
+  retrospective_protocol: prompt_conditioned
+  internal_pairs: 1000
+  external_manifest: MSR-VTT_1K-A-derived_one_caption
+  external_pairs: 1000
+  metrics: [Recall@1, Recall@5, Recall@10, MedianRank, MeanRank]
+limitations:
+  prompt_conditioned_evaluator_not_in_release: true
+  original_split_manifest_bytes_not_in_release: true
+  third_party_media_not_redistributed: true

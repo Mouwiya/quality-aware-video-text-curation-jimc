@@ -1,0 +1,3 @@
+# Tables reproduced from the December 2026 V5 manuscript
+
+Tables 1–5 are provided as structured CSV for inspection; they transcribe final V5 displayed aggregate values (rounded as in manuscript). Table 4 differences are in percentage points and matched-seed sign-flip p-values. Blank SD fields indicate a single pretrained checkpoint evaluation. Published values should be checked against the definitive typeset article before final release. Primary internal independent-feature Recall@1 is 36.70% for pretrained; retrospective reproduced 36.50% is a separately qualified result. External MSR-VTT is a fixed one-caption 1K-A-derived manifest with unverified upstream caption-selection provenance.

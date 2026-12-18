@@ -1,0 +1,17 @@
+Item,Random-10K,Alignment-10K,Quality-10K
+Selection rule,Uniform random,Top-ranked alignment pairs,Top-ranked combined-score pairs
+Ranking criterion,Not applicable,Alignment(v;t),Q(v;t)
+Minimum retained score,Not applicable,0.106,0.275
+Pairs per subset,10000,10000,10000
+Shared IDs with internal eval.,0,0,0
+Subset selection seed,42,42,42
+Training random seeds,"7;123;2025","7;123;2025","7;123;2025"
+Initial model checkpoint,microsoft/xclip-base-patch32,Same,Same
+Video frames sampled,8,8,8
+Frame resolution,224x224,224x224,224x224
+Optimiser,AdamW,AdamW,AdamW
+Learning rate,0.00001,0.00001,0.00001
+Weight decay,0.01,0.01,0.01
+Batch size,4,4,4
+Epochs,5,5,5
+Precision,FP16 AMP on CUDA,Same,Same

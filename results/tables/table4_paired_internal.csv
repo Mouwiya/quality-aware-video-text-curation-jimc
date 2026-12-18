@@ -1,0 +1,13 @@
+Direction,Metric,Comparison,Mean_difference,Descriptive_CI95_low,Descriptive_CI95_high,Exact_p
+text-to-video,R@1,Quality - Random,1.83,-5.87,9.54,0.50
+text-to-video,R@1,Quality - Alignment,3.30,-2.25,8.85,0.25
+text-to-video,R@5,Quality - Random,-0.40,-12.81,12.01,1.00
+text-to-video,R@5,Quality - Alignment,3.50,-3.67,10.67,0.25
+text-to-video,R@10,Quality - Random,-1.80,-14.06,10.46,0.50
+text-to-video,R@10,Quality - Alignment,3.17,-2.19,8.53,0.25
+video-to-text,R@1,Quality - Random,1.27,-1.22,3.75,0.25
+video-to-text,R@1,Quality - Alignment,4.03,-0.47,8.54,0.25
+video-to-text,R@5,Quality - Random,0.63,-4.04,5.31,1.00
+video-to-text,R@5,Quality - Alignment,5.90,-2.69,14.49,0.25
+video-to-text,R@10,Quality - Random,-1.00,-4.23,2.23,0.50
+video-to-text,R@10,Quality - Alignment,4.83,-7.07,16.73,0.50

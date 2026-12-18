@@ -1,0 +1,9 @@
+Direction,Model,R@1_mean_pct,R@1_sd_pct,R@5_mean_pct,R@5_sd_pct,R@10_mean_pct,R@10_sd_pct,MedR_mean,MedR_sd,MeanR_mean,MeanR_sd
+text-to-video,Pretrained X-CLIP,36.70,,61.10,,71.10,,3.00,,32.91,
+text-to-video,Random-10K,22.80,1.83,49.10,3.33,62.13,3.75,5.67,0.58,24.40,2.45
+text-to-video,Alignment-10K,21.33,2.03,45.20,2.78,57.17,3.61,7.33,1.53,30.94,2.10
+text-to-video,Quality-10K,24.63,2.98,48.70,5.63,60.33,5.71,6.33,2.31,27.62,8.95
+video-to-text,Pretrained X-CLIP,43.50,,70.10,,78.50,,2.00,,15.76,
+video-to-text,Random-10K,21.10,2.65,46.93,3.67,60.07,4.39,6.67,1.15,28.07,6.99
+video-to-text,Alignment-10K,18.33,2.55,41.67,2.46,54.23,2.50,8.33,1.15,34.41,3.36
+video-to-text,Quality-10K,22.37,2.95,47.57,4.91,59.07,5.56,6.67,2.08,28.72,8.59
