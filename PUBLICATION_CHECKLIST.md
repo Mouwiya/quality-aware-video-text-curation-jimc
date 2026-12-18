@@ -9,11 +9,16 @@ This repository is a curated publication companion; the original development rep
 - [x] Distinguish original independent-feature retrieval from retrospective prompt-conditioned scoring.
 - [x] Include the historic freeze inventory and its SHA-256 references.
 - [x] Exclude downloaded videos, caches, checkpoint weights and source dataset archives.
+- [x] Add V5 Figures 1–4 and Supplementary Figures S1–S3 under `figures/`.
+- [x] Add V5-aligned main Tables 1–5 under `results/tables/`.
+- [x] Document manifest access restrictions in `provenance/frozen_manifest_audit.md`.
 - [ ] Decide whether frozen selection and evaluation manifests may be redistributed; inspect CSV columns for original captions, identifiable URLs or restricted video metadata **before publication**.
 - [ ] If permissible, add the exact frozen manifest bytes, and verify their SHA-256 checksums against the historic inventory.
-- [ ] If not permissible, document the restricted-input access procedure and maintain the explicit incomplete-replay limitation.
-- [ ] Check that all source code and result files are appropriate for public disclosure, and that no local paths, credentials, API tokens or licensing-restricted material are present.
-- [ ] Verify that any published manuscript Data Availability link points to this **JIMC** repository.
+- [x] Document withheld-manifest restrictions and incomplete-replay limitations; add an access-request procedure if one can be supported.
+- [x] Perform a basic static scan of 21 committed Python scripts for obvious hardcoded tokens, credentials, personal Windows paths and direct media URLs (no matches). This is not a comprehensive security audit.
+- [ ] Complete final manual public-release inspection, including third-party licensing and any unscanned data content.
+- [ ] Verify that the final submitted manuscript Data Availability link points to this **JIMC** repository.
+- [ ] Choose and add a software licence after confirming ownership/third-party rights.
 - [ ] Change this repository's visibility from **private** to **public** no later than publication, then verify access in a signed-out browser.
 - [ ] Add the final article DOI and publication metadata to README/CITATION.cff after acceptance.
 

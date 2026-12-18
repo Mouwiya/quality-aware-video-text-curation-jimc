@@ -27,7 +27,10 @@ External MSR-VTT testing uses a fixed 1,000-video, **one-designated-caption-per-
 ## Contents
 
 - `scripts/` — selected source-code implementations for preparation, scoring, split building, cached-frame X-CLIP training, retrieval evaluation and diagnostics.
-- `results/` — aggregate numerical evidence and selected diagnostics backing the article.
+- [`figures/`](figures/) — final V5 Figures 1–4 and supplementary Figures S1–S3 (PNG files).
+- [`results/tables/`](results/tables/) — CSV transcriptions of the manuscript's main Tables 1–5.
+- `results/revision_2026/` — aggregate numerical evidence and selected diagnostics backing the article.
+- [`configs/fixed_budget_jimc.yaml`](configs/fixed_budget_jimc.yaml) — recorded experimental settings.
 - `provenance/` — frozen source-file checksums and an explanation of what is and is not reproducible from the public snapshot.
 - `requirements.txt` — dependency constraints from the development repository (not a complete version lock).
 
