@@ -17,8 +17,10 @@ This repository is a curated publication companion; the original development rep
 - [x] Document withheld-manifest restrictions and incomplete-replay limitations; add an access-request procedure if one can be supported.
 - [x] Perform a basic static scan of 21 committed Python scripts for obvious hardcoded tokens, credentials, personal Windows paths and direct media URLs (no matches). This is not a comprehensive security audit.
 - [ ] Complete final manual public-release inspection, including third-party licensing and any unscanned data content.
+- [x] Verify all seven uploaded figure PNGs are byte-identical to the V5 figure package (Git blob SHA-1 match).
 - [ ] Verify that the final submitted manuscript Data Availability link points to this **JIMC** repository.
-- [ ] Choose and add a software licence after confirming ownership/third-party rights.
+- [x] Add an MIT licence for original project software with clear third-party exclusions.
+- [ ] Confirm rights to license all contributed code and figures; review any external/copied components before public release.
 - [ ] Change this repository's visibility from **private** to **public** no later than publication, then verify access in a signed-out browser.
 - [ ] Add the final article DOI and publication metadata to README/CITATION.cff after acceptance.
 

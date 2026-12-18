@@ -36,6 +36,10 @@ External MSR-VTT testing uses a fixed 1,000-video, **one-designated-caption-per-
 
 See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for evaluation assumptions, missing-input caveats and illustrative execution order.
 
+## Software licence and third-party rights
+
+The original research software in this companion repository is released under the [MIT License](LICENSE), to the extent the repository author owns the relevant rights. This licence **does not** apply to third-party WebVid/MSR-VTT materials, video URLs, video contents, pretrained model weights or third-party dependencies, each of which remains subject to its own terms. The provided figures and result summaries document the research; contact the author for uses not clearly covered by the software licence.
+
 ## Availability and limitations
 
 Exact replication requires the **frozen split manifests and accessible third-party video content**, which are not automatically available in this snapshot; the recorded SHA-256 values document the original manifests rather than providing their bytes. Available code and aggregate results support inspection of the design and reported statistics, not a guarantee of full end-to-end replay on another machine.
