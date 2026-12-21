@@ -2,6 +2,12 @@
 
 Companion repository for the manuscript **“Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget”** (JIMC-0029-2026).
 
+## Publication status
+
+**Accepted for publication — 21 December 2026.** The [Journal of Intelligent Media Computing (JIMC)](https://jimc.upm.edu.my/) accepted the associated article (manuscript **JIMC-0029-2026.R3**; journal acceptance record **JIMC-0029-2026**) for **Volume 1, Issue 2 (2026)**. Production and author-proof review are pending. **A DOI, page range and final publication date have not yet been assigned or confirmed.** Acceptance is not publication.
+
+**Article:** Al-Qaisieh, M. S. A. *Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget*. Accepted for publication in *Journal of Intelligent Media Computing*, 1(2), 2026. Final bibliographic citation to follow publication.
+
 This is a **publication-facing, curated snapshot** of scripts and supporting aggregate results. The original development and reviewer-audit repository is retained **unchanged** as a [historical reference](https://github.com/Mouwiya/quality-aware-video-text-curation). It is not a dependency required to understand the contents here, although access to that original private repository may be restricted.
 
 ## Research question and scope
@@ -46,10 +52,6 @@ Exact replication requires the **frozen split manifests and accessible third-par
 
 The **original development repository is retained for reference and is not modified by this release**: https://github.com/Mouwiya/quality-aware-video-text-curation
 
-## Licence and third-party resources
-
-The original software code in this repository is released under the [MIT licence](LICENSE), subject to the rights of the respective contributors. This code licence does **not** grant rights to WebVid, MSR-VTT, source videos, video captions, pretrained models, or other third-party materials; their terms apply independently.
-
 ## Citation
 
-Please cite the associated JIMC article once its final publication metadata and DOI are available. Do not cite this repository as the creator of the underlying datasets.
+The associated article was **accepted on 21 December 2026** for JIMC Volume 1, Issue 2 (2026). Cite it as an accepted manuscript until the journal supplies final publication details, then use the final published citation and DOI. Do not cite this repository as the creator of the underlying datasets.
