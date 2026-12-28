@@ -1,8 +1,24 @@
 cff-version: 1.2.0
-message: "Please cite the associated JIMC article (accepted 21 December 2026); final publication details and DOI are pending."
+message: "Please cite the published journal article via the preferred citation below."
 authors:
   - family-names: "Al-Qaisieh"
     given-names: "Mouwiya S. A."
 title: "Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget — reproducibility companion"
 type: software
 repository-code: "https://github.com/Mouwiya/quality-aware-video-text-curation-jimc"
+url: "https://jimc.upm.edu.my/ArticleDetails?id=13"
+date-released: "2026-12-28"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Al-Qaisieh"
+      given-names: "Mouwiya S. A."
+  title: "Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget"
+  journal: "Journal of Intelligent Media Computing"
+  year: 2026
+  volume: 1
+  issue: 2
+  start: 280
+  end: 309
+  doi: "10.47836/jimc.1.2.03"
+  url: "https://doi.org/10.47836/jimc.1.2.03"
