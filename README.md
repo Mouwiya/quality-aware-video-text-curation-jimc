@@ -2,11 +2,16 @@
 
 Companion repository for the manuscript **“Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget”** (JIMC-0029-2026).
 
-## Publication status
+## Published article
 
-**Accepted for publication — 21 December 2026.** The [Journal of Intelligent Media Computing (JIMC)](https://jimc.upm.edu.my/) accepted the associated article (manuscript **JIMC-0029-2026.R3**; journal acceptance record **JIMC-0029-2026**) for **Volume 1, Issue 2 (2026)**. Production and author-proof review are pending. **A DOI, page range and final publication date have not yet been assigned or confirmed.** Acceptance is not publication.
+**Published on 28 December 2026** in the *Journal of Intelligent Media Computing*, **1**(2), 280–309.
 
-**Article:** Al-Qaisieh, M. S. A. *Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget*. Accepted for publication in *Journal of Intelligent Media Computing*, 1(2), 2026. Final bibliographic citation to follow publication.
+**Official article:** [Journal article details](https://jimc.upm.edu.my/ArticleDetails?id=13)  
+**DOI:** [10.47836/jimc.1.2.03](https://doi.org/10.47836/jimc.1.2.03)  
+**Author:** Mouwiya S. A. Al-Qaisieh  
+**Received:** 15 September 2026 · **Accepted:** 21 December 2026 · **Published:** 28 December 2026
+
+**Published citation:** Al-Qaisieh, M. S. A. (2026). Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget. *Journal of Intelligent Media Computing, 1*(2), 280–309. https://doi.org/10.47836/jimc.1.2.03
 
 This is a **publication-facing, curated snapshot** of scripts and supporting aggregate results. The original development and reviewer-audit repository is retained **unchanged** as a [historical reference](https://github.com/Mouwiya/quality-aware-video-text-curation). It is not a dependency required to understand the contents here, although access to that original private repository may be restricted.
 
@@ -54,4 +59,24 @@ The **original development repository is retained for reference and is not modif
 
 ## Citation
 
-The associated article was **accepted on 21 December 2026** for JIMC Volume 1, Issue 2 (2026). Cite it as an accepted manuscript until the journal supplies final publication details, then use the final published citation and DOI. Do not cite this repository as the creator of the underlying datasets.
+Please cite the **published journal article**, rather than the repository or the underlying third-party datasets.
+
+> Al-Qaisieh, M. S. A. (2026). Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget. *Journal of Intelligent Media Computing, 1*(2), 280–309. https://doi.org/10.47836/jimc.1.2.03
+
+**BibTeX**
+
+```bibtex
+@article{alqaisieh2026datacuration,
+  author  = {Al-Qaisieh, Mouwiya S. A.},
+  title   = {Data Curation for Weakly Supervised Video-Text Retrieval Under a Fixed Training Budget},
+  journal = {Journal of Intelligent Media Computing},
+  year    = {2026},
+  volume  = {1},
+  number  = {2},
+  pages   = {280--309},
+  doi     = {10.47836/jimc.1.2.03},
+  url     = {https://doi.org/10.47836/jimc.1.2.03}
+}
+```
+
+GitHub's **Cite this repository** menu uses [CITATION.cff](CITATION.cff), which now points to the published article.
